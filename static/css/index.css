@@ -3,6 +3,12 @@ body > #wrapper {
     margin-top: 3em;
 }
 
+@media (prefers-color-scheme: dark) {
+    :root[data-auto-dark] #ep-simple-creator-button {
+        border-color: var(--muted-border, #d2d2d2);
+    }
+}
+
 #ep-simple-creator-button {
     padding: 0.75em 1.5em;
     border: 1px solid var(--etherpad-border, #b8b8b8);
