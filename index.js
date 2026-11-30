@@ -21,9 +21,10 @@ exports.eejsBlock_indexWrapper = function(hook_name, args) {
     args.content += '<script>' + String(go2Next) + '</script>';
     args.content += '<script>' + String(setupCreatorButton) + '</script>';
     args.content += '<script>document.addEventListener("DOMContentLoaded", setupCreatorButton);</script>';
+};
 
-    // Center the simplified start page.
-    args.content += "<style>body > #wrapper{margin: auto; margin-top: 3em;}</style>";
+exports.eejsBlock_indexCustomStyles = function(hook_name, args) {
+    args.content += '<link rel="stylesheet" href="static/plugins/ep_simple_creator/static/css/index.css">';
 };
 
 function setupCreatorButton() {
@@ -32,6 +33,7 @@ function setupCreatorButton() {
 
     // Replace the original button and its event handlers.
     const replacement = button.cloneNode(true);
+    replacement.id = 'ep-simple-creator-button';
     button.replaceWith(replacement);
 
     const key = 'ep_simple_creator.create';

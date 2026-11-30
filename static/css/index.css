@@ -1,0 +1,28 @@
+body > #wrapper {
+    margin: auto;
+    margin-top: 3em;
+}
+
+#ep-simple-creator-button {
+    padding: 0.75em 1.5em;
+    border: 1px solid var(--etherpad-border, #b8b8b8);
+    border-radius: 0.4em;
+    background: var(--home-surface, #fff);
+    color: var(--home-text, #222);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#ep-simple-creator-button:hover {
+    background: var(--muted-background, #f1f1f1);
+}
+
+#ep-simple-creator-button:active {
+    transform: translateY(1px);
+}
+
+#ep-simple-creator-button:focus-visible {
+    outline: 2px solid var(--home-text, #245a42);
+    outline-offset: 2px;
+}

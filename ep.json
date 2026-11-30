@@ -4,6 +4,7 @@
       "name": "simple_creator",
       "hooks": {
         "expressCreateServer" : "ep_simple_creator/index:registerRoute",
+        "eejsBlock_indexCustomStyles": "ep_simple_creator/index",
         "eejsBlock_indexWrapper": "ep_simple_creator/index"
       }
     }
